@@ -1,0 +1,8 @@
+{
+  "name": "Ember & Bun",
+  "description": "Ember & Bun: Smash Burger Scroll Story — smashed to order, stacked one layer at a time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
